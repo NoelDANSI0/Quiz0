@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+venv/
+env/
+*.pyo
+*.pyd
+.Python
+*.sqlite3
+*.db
+.idea/
+.vscode/
+*.egg-info/
+dist/
+build/
