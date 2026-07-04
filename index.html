@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz0 Interactif</title>
+    
+<style>
+        body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f9;
+        text-align: center;
+        margin: 0;
+        padding: 20px;
+        }
+
+        h1 {
+        color: #333;
+        }
+
+        .question {
+        margin: 20px 0;
+        padding: 10px;
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+
+        button {
+        background: #4CAF50;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        }
+
+        button:hover {
+        background: #45a049;
+        }
+
+</style>
+
+</head>
+<body>
+    <h1>Quiz0 Interactif</h1>
+    <form action="/resultat" method="post">
+        <div class="question">
+            <p>1. Quelle est la capitale de la France ?</p>
+            <input type="radio" name="q1" value="Paris"> Paris<br>
+            <input type="radio" name="q1" value="Lyon"> Lyon<br>
+            <input type="radio" name="q1" value="Marseille"> Marseille<br>
+        </div>
+
+        <div class="question">
+            <p>2. Combien font 5 × 3 ?</p>
+            <input type="radio" name="q2" value="15"> 15<br>
+            <input type="radio" name="q2" value="10"> 10<br>
+            <input type="radio" name="q2" value="20"> 20<br>
+        </div>
+
+        <div class="question">
+            <p>3. Quelle est la couleur du ciel ?</p>
+            <input type="radio" name="q3" value="Bleu"> Bleu<br>
+            <input type="radio" name="q3" value="Vert"> Vert<br>
+            <input type="radio" name="q3" value="Rouge"> Rouge<br>
+        </div>
+
+        <div class="question">
+            <p>4.Quelle est l'age du president Macron?</p>
+            <input type="radio" name="q4" value="52"> 52<br>
+            <input type="radio" name="q4" value="48"> 48<br>
+            <input type="radio" name="q4" value="60"> 60<br>
+        </div>
+        <div class="question">
+            <p>5. Quelle est la capitale de l'Espagne ?</p>
+            <input type="radio" name="q5" value="Madrid"> Madrid<br>
+            <input type="radio" name="q5" value="Barcelone"> Barcelone<br>
+            <input type="radio" name="q5" value="Valence"> Valence<br>
+        </div>
+        <button type="submit">Valider</button>
+    </form>
+</body>
+</html>
